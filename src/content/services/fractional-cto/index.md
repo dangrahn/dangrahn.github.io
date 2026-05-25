@@ -7,7 +7,7 @@ coverImage:
   alt: Fractional CTO service illustration
 headline: Fractional CTO
 subheadline: Senior technical leadership until you're ready to hire your own.
-ctaUrl: https://www.linkedin.com/in/dangrahn/
+ctaUrl: https://www.linkedin.com/in/danielgrahn/
 ctaText: Let's talk
 order: 1
 ---

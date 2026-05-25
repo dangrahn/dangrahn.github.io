@@ -7,7 +7,7 @@ coverImage:
   alt: AI-Native Advisor service illustration
 headline: AI-Native Advisor
 subheadline: Your team doesn't need an AI strategy deck. It needs an operator.
-ctaUrl: https://www.linkedin.com/in/dangrahn/
+ctaUrl: https://www.linkedin.com/in/danielgrahn/
 ctaText: Let's talk
 order: 3
 ---

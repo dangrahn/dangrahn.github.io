@@ -4,7 +4,7 @@ tagline: Product ownership from someone who can read the codebase
 description: I bridge the gap between what your users need and what your engineers build. Product strategy, backlog management, and sprint leadership from someone who's shipped code and shipped products.
 headline: Technical Product Owner
 subheadline: Product leadership that speaks both business and code.
-ctaUrl: https://www.linkedin.com/in/dangrahn/
+ctaUrl: https://www.linkedin.com/in/danielgrahn/
 ctaText: Let's talk
 order: 2
 ---
