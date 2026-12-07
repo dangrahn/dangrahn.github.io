@@ -5,5 +5,5 @@ avatarImage:
 ---
 
 Hi, I’m Daniel Grahn.<br />
-AI-Native Software Engineer from 🇸🇪<br />
-Building in public and sharing my journey.
+Founder and AI Engineer from 🇸🇪<br />
+Building the last piece of work at [Deed Labs](https://deedlabs.ai).
