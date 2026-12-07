@@ -18,7 +18,7 @@ Software engineers have already been through this shift. Businesses in other ind
 
 People call this work forward deployed engineering. I don't love the name. But I do think engineers who can help businesses apply AI to solve more and bigger problems will be in high demand.
 
-Over the years I've observed two kinds of software developers. The first kind has always cared about the problem being solved: the user, the customer and what they need. Code was how they solved it. The second kind has always been more interested in the code itself. Optimizing the code and how it runs is what they enjoy.
+Over the years I've observed two kinds of software engineers. The first kind has always cared about the problem being solved: the user, the customer and what they need. Code was how they solved it. The second kind has always been more interested in the code itself. Optimizing the code and how it runs is what they enjoy.
 
 The first kind is who businesses need now. I have always identified as one of them: the problem-focused engineer, less the code-only expert. Our goal is the same as before: to solve the problem. With AI writing the code, we can take on bigger, bolder problems. To me that feels like the start of a golden age.
 
