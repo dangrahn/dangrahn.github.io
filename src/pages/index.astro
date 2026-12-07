@@ -46,11 +46,7 @@ const services = (await getCollection('services')).sort((a, b) => a.data.order -
     services.length > 0 && (
       <section id="consultancy">
         <BlockHeader>Consultancy</BlockHeader>
-        <ServicesSection services={services} extraItem={{
-          href: '/ai-coach',
-          name: 'AI Competence Development (online)',
-          tagline: 'Hands-on AI competence development workshop',
-        }} />
+        <ServicesSection services={services} />
       </section>
     )
   }
