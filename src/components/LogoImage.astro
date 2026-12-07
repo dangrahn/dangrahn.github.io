@@ -1,0 +1,22 @@
+---
+import { Image } from 'astro:assets'
+
+interface Props {
+  src: ImageMetadata
+  alt: string
+}
+
+const { src, alt } = Astro.props
+
+const HEIGHT = 48
+// Follow the logo's own aspect ratio so a wordmark is not squeezed into a square
+const size = { width: Math.round((HEIGHT * src.width) / src.height), height: HEIGHT }
+---
+
+{
+  src.format === 'svg' ? (
+    <img src={src.src} alt={alt} class="rounded-lg shrink-0 h-12 w-auto" {...size} />
+  ) : (
+    <Image src={src} alt={alt} class="rounded-lg shrink-0" {...size} />
+  )
+}

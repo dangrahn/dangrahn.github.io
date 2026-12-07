@@ -9,7 +9,7 @@ import HomeBanner from '~/components/HomeBanner.astro'
 import siteConfig from '~/site.config'
 import TagsSection from '~/components/TagsSection.astro'
 import SeriesSection from '~/components/SeriesSection.astro'
-import ProductsSection from '~/components/ProductsSection.astro'
+import AgencySection from '~/components/AgencySection.astro'
 import ServicesSection from '~/components/ServicesSection.astro'
 
 const home = await getCollection('home')
@@ -30,7 +30,7 @@ const postsHaveTags = sortedPosts.some(
 
 const postsHaveSeries = sortedPosts.some((post) => post.data.series)
 
-const products = await getCollection('products')
+const agencies = await getCollection('agency')
 const services = (await getCollection('services')).sort((a, b) => a.data.order - b.data.order)
 ---
 
@@ -55,10 +55,10 @@ const services = (await getCollection('services')).sort((a, b) => a.data.order -
     )
   }
   {
-    products.length > 0 && (
+    agencies.length > 0 && (
       <section>
-        <BlockHeader>Products</BlockHeader>
-        <ProductsSection products={products} />
+        <BlockHeader>Your Applied AI Partner</BlockHeader>
+        <AgencySection agencies={agencies} />
       </section>
     )
   }

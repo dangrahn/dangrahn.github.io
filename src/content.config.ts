@@ -50,8 +50,8 @@ const addendumCollection = defineCollection({
     }),
 })
 
-const productsCollection = defineCollection({
-  loader: glob({ pattern: ['**/*.md', '**/*.mdx'], base: './src/content/products' }),
+const agencyCollection = defineCollection({
+  loader: glob({ pattern: ['**/*.md', '**/*.mdx'], base: './src/content/agency' }),
   schema: ({ image }) =>
     z.object({
       name: z.string(),
@@ -91,6 +91,6 @@ export const collections = {
   posts: postsCollection,
   home: homeCollection,
   addendum: addendumCollection,
-  products: productsCollection,
+  agency: agencyCollection,
   services: servicesCollection,
 }

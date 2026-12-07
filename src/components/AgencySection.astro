@@ -1,0 +1,36 @@
+---
+import type { CollectionEntry } from 'astro:content'
+import LogoImage from '~/components/LogoImage.astro'
+
+interface Props {
+  agencies: CollectionEntry<'agency'>[]
+}
+
+const { agencies } = Astro.props
+---
+
+<ul class="grid grid-cols-1 sm:grid-cols-2 gap-4 my-5">
+  {
+    agencies.map(({ data: agency }) => (
+      <li>
+        <a
+          href={agency.url}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="flex items-center gap-4 p-4 bg-accent/7 rounded-lg border-transparent hover:border-accent/20 border-1 transition-colors"
+        >
+          {agency.logo && (
+            <LogoImage src={agency.logo.src} alt={agency.logo.alt || agency.name} />
+          )}
+          <div class="min-w-0">
+            {/* The logo is a wordmark, so the name is only written out without one */}
+            {!agency.logo && (
+              <h3 class="font-semibold text-foreground/90 truncate">{agency.name}</h3>
+            )}
+            <p class="text-xs text-foreground/50 line-clamp-2">{agency.description}</p>
+          </div>
+        </a>
+      </li>
+    ))
+  }
+</ul>
